@@ -8,10 +8,6 @@ RESTful API backend for the Todo and Shopping List React application.
 - **CORS**: Cross-origin resource sharing
 - **Node.js**: Runtime environment
 
-## API Endpoints
-
-Base URL: `https://your-api-url.onrender.com`
-
 ### Get All Items
 
 ```
